@@ -128,6 +128,21 @@
     </cardfunction>
 
     <cardfunction>
+        <label>+Corrupted Damage</label>
+        <kind>ADDCOUNTER</kind>
+        <color>black</color>
+        <PositionX>.75</PositionX>
+        <PositionY>.2</PositionY>
+        <includeasbutton>yes</includeasbutton>
+    </cardfunction>
+
+    <cardfunction>
+        <label>-Corrupted Damage</label>
+        <kind>REMOVECOUNTER</kind>
+        <includeasbutton>yes</includeasbutton>
+    </cardfunction>
+
+    <cardfunction>
         <label>+Fighting</label>
         <kind>ADDCOUNTER</kind>
         <color>blue</color>
@@ -181,14 +196,14 @@
         <color>green</color>
         <PositionX>.5</PositionX>
         <PositionY>1</PositionY>
-        <includeasbutton>no</includeasbutton>
+        <includeasbutton>yes</includeasbutton>
     </cardfunction>
 
     <cardfunction>
         <label>-Counter</label>
         <kind>REMOVECOUNTER</kind>
         <color>green</color>
-        <includeasbutton>no</includeasbutton>
+        <includeasbutton>yes</includeasbutton>
     </cardfunction>
 
     <cardfunction>
