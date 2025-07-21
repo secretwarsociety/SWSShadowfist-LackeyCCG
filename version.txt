@@ -1,6 +1,6 @@
 <version>
-<lastupdateYYMMDD>250611</lastupdateYYMMDD>
+<lastupdateYYMMDD>250721</lastupdateYYMMDD>
 <versionurl>https://raw.githubusercontent.com/secretwarsociety/SWSShadowfist-LackeyCCG/main/version.txt</versionurl>
 <updateurl>https://raw.githubusercontent.com/secretwarsociety/SWSShadowfist-LackeyCCG/main/updatelist.txt</updateurl>
-<message>Fix Shadow of the Jaguar, Battlecopter, Path to Enlightenment, Monkey King</message>
+<message>Add Corrupted Damage button and SWS Modern format</message>
 </version>
