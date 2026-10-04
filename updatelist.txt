@@ -1,9 +1,9 @@
-sws	07-21-25
+sws	10-04-26
 plugins/sws/bot.jpg	https://raw.githubusercontent.com/secretwarsociety/SWSShadowfist-LackeyCCG/main/bot.jpg	-6212
 plugins/sws/formats.txt	https://raw.githubusercontent.com/secretwarsociety/SWSShadowfist-LackeyCCG/main/formats.txt	141542
-plugins/sws/plugininfo.txt	https://raw.githubusercontent.com/secretwarsociety/SWSShadowfist-LackeyCCG/main/plugininfo.txt	468092
+plugins/sws/plugininfo.txt	https://raw.githubusercontent.com/secretwarsociety/SWSShadowfist-LackeyCCG/main/plugininfo.txt	468207
 plugins/sws/pluginpreferences.txt	https://raw.githubusercontent.com/secretwarsociety/SWSShadowfist-LackeyCCG/main/pluginpreferences.txt	0
-plugins/sws/version.txt	https://raw.githubusercontent.com/secretwarsociety/SWSShadowfist-LackeyCCG/main/version.txt	34872
+plugins/sws/version.txt	https://raw.githubusercontent.com/secretwarsociety/SWSShadowfist-LackeyCCG/main/version.txt	32566
 plugins/sws/packs/packdefinitions.txt	https://raw.githubusercontent.com/secretwarsociety/SWSShadowfist-LackeyCCG/main/packs/packdefinitions.txt	1726794
 plugins/sws/packs/packdefinitions1.xml	https://raw.githubusercontent.com/secretwarsociety/SWSShadowfist-LackeyCCG/main/packs/packdefinitions1.xml	256160
 plugins/sws/packs/packdefinitions2.xml	https://raw.githubusercontent.com/secretwarsociety/SWSShadowfist-LackeyCCG/main/packs/packdefinitions2.xml	1690263
@@ -88,6 +88,7 @@ plugins/sws/sets/shaolinshowdown.txt	https://raw.githubusercontent.com/secretwar
 plugins/sws/sets/shurikensandsixguns.txt	https://raw.githubusercontent.com/secretwarsociety/SWSShadowfist-LackeyCCG/main/sets/shurikensandsixguns.txt	3303559
 plugins/sws/sets/standard.txt	https://raw.githubusercontent.com/secretwarsociety/SWSShadowfist-LackeyCCG/main/sets/standard.txt	6107196
 plugins/sws/sets/swserrata.txt	https://raw.githubusercontent.com/secretwarsociety/SWSShadowfist-LackeyCCG/main/sets/swserrata.txt	123990
+plugins/sws/sets/tbp.txt	https://raw.githubusercontent.com/secretwarsociety/SWSShadowfist-LackeyCCG/main/sets/tbp.txt	2526518
 plugins/sws/sets/thronewar.txt	https://raw.githubusercontent.com/secretwarsociety/SWSShadowfist-LackeyCCG/main/sets/thronewar.txt	2179384
 plugins/sws/sets/twofistedtales.txt	https://raw.githubusercontent.com/secretwarsociety/SWSShadowfist-LackeyCCG/main/sets/twofistedtales.txt	3220589
 plugins/sws/sets/yearofthedragon.txt	https://raw.githubusercontent.com/secretwarsociety/SWSShadowfist-LackeyCCG/main/sets/yearofthedragon.txt	2446627
@@ -95,6 +96,6 @@ plugins/sws/sets/yearofthegoat.txt	https://raw.githubusercontent.com/secretwarso
 plugins/sws/sets/setimages/general/cardback.jpg	https://raw.githubusercontent.com/secretwarsociety/SWSShadowfist-LackeyCCG/main/sets/setimages/general/cardback.jpg	-44355
 plugins/sws/sets/setimages/general/spawned.jpg	https://raw.githubusercontent.com/secretwarsociety/SWSShadowfist-LackeyCCG/main/sets/setimages/general/spawned.jpg	-18038
 plugins/sws/uninstall.txt	https://raw.githubusercontent.com/secretwarsociety/SWSShadowfist-LackeyCCG/main/uninstall.txt	8976
-plugins/sws/CardImageURLs1.txt	https://raw.githubusercontent.com/secretwarsociety/SWSShadowfist-LackeyCCG/main/CardImageURLs1.txt	59380626
+plugins/sws/CardImageURLs1.txt	https://raw.githubusercontent.com/secretwarsociety/SWSShadowfist-LackeyCCG/main/CardImageURLs1.txt	60631088
 CardURLFiles:
 CardImageURLs1.txt
