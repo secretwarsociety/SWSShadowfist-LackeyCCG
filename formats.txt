@@ -70,6 +70,7 @@
 	<set>bettertomorrow</set>
 	<set>betteryesterday</set>
 	<set>abtpromos</set>
+	<set>berlinincursion</set>
 </format>
 
 
