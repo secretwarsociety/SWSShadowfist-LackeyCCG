@@ -1,6 +1,6 @@
 <version>
-<lastupdateYYMMDD>261102</lastupdateYYMMDD>
+<lastupdateYYMMDD>261206</lastupdateYYMMDD>
 <versionurl>https://raw.githubusercontent.com/secretwarsociety/SWSShadowfist-LackeyCCG/main/version.txt</versionurl>
 <updateurl>https://raw.githubusercontent.com/secretwarsociety/SWSShadowfist-LackeyCCG/main/updatelist.txt</updateurl>
-<message>The Berlin Incursion set renamed from TBP; Automobot updated.</message>
+<message>Herbert suit errata</message>
 </version>
